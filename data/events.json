@@ -1,0 +1,16 @@
+[
+  {
+    "id": "1",
+    "title": "Tech Fest 2025",
+    "dateISO": "2025-12-05T10:00:00Z",
+    "imageUrl": "https://picsum.photos/300/200?1",
+    "description": "A celebration of innovation, technology, and ideas."
+  },
+  {
+    "id": "2",
+    "title": "Cultural Night",
+    "dateISO": "2025-11-15T18:00:00Z",
+    "imageUrl": "https://picsum.photos/300/200?2",
+    "description": "An evening of dance, drama, and music performances."
+  }
+]

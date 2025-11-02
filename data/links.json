@@ -1,0 +1,10 @@
+[
+  { "id": "1", "label": "Library Portal", "url": "https://library.example.com" },
+  { "id": "2", "label": "Online Attendance", "url": "https://attendance.example.com" },
+  { "id": "3", "label": "Results", "url": "https://results.example.com" },
+  { "id": "4", "label": "Canteen Menu", "url": "https://canteen.example.com" },
+  { "id": "5", "label": "Bus Schedule", "url": "https://bus.example.com" },
+  { "id": "6", "label": "Student Handbook", "url": "https://handbook.example.com" },
+  { "id": "7", "label": "Campus Map", "url": "https://map.example.com" },
+  { "id": "8", "label": "Clubs & Activities", "url": "https://clubs.example.com" }
+]
